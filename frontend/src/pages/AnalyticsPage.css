@@ -1,0 +1,131 @@
+/* Analytics Page - Clean & Organized Layout */
+
+.analytics-page {
+  min-height: 100vh;
+  background: var(--gray-light);
+}
+
+.page-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: var(--spacing-lg);
+}
+
+/* Header */
+.page-header {
+  margin-bottom: var(--spacing-2xl);
+  padding-bottom: var(--spacing-lg);
+  border-bottom: 2px solid var(--border);
+}
+
+.page-header h1 {
+  font-size: 2rem;
+  color: var(--dark);
+  margin-bottom: var(--spacing-sm);
+}
+
+.page-header p {
+  color: var(--gray);
+  font-size: 0.95rem;
+}
+
+/* Quick Stats */
+.quick-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-2xl);
+}
+
+.stat-box {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.stat-label {
+  color: var(--gray);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.stat-value.income {
+  color: var(--secondary);
+}
+
+.stat-value.expense {
+  color: var(--danger);
+}
+
+.stat-value.positive {
+  color: var(--secondary);
+}
+
+.stat-value.negative {
+  color: var(--danger);
+}
+
+/* Card */
+.card {
+  background: var(--white);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.card h2 {
+  color: var(--dark);
+  margin-bottom: var(--spacing-lg);
+  font-size: 1.2rem;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: var(--spacing-md);
+}
+
+.card p {
+  color: var(--gray);
+  margin: 0;
+}
+
+/* Charts Section */
+.charts-section {
+  margin-bottom: var(--spacing-2xl);
+}
+
+/* Reports Section */
+.reports-section {
+  margin-bottom: var(--spacing-2xl);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .page-container {
+    padding: var(--spacing-md);
+  }
+
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .quick-stats {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .card {
+    padding: var(--spacing-md);
+  }
+
+  .card h2 {
+    font-size: 1.1rem;
+  }
+}

@@ -1,0 +1,194 @@
+/* ========================================
+   REPORT BUTTONS - PROFESSIONAL DESIGN
+   ======================================== */
+
+.report-buttons-container {
+  background: linear-gradient(
+    135deg,
+    var(--gray-50) 0%,
+    var(--primary-light) 100%
+  );
+  padding: 24px;
+  border-radius: 12px;
+  border: 2px solid var(--primary-light);
+  margin: 24px 0;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.1);
+}
+
+.report-buttons-container h4 {
+  margin-top: 0;
+  margin-bottom: 16px;
+  color: var(--gray-900);
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-buttons-container h4::before {
+  content: "📊";
+  font-size: 1.25rem;
+}
+
+.report-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+
+.report-button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.report-button.pdf {
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: white;
+  box-shadow: 0 2px 8px rgba(245, 158, 11, 0.3);
+}
+
+.report-button.pdf:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(245, 158, 11, 0.4);
+}
+
+.report-button.pdf::before {
+  content: "📄";
+}
+
+.report-button.email {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+  box-shadow: 0 2px 8px rgba(59, 130, 246, 0.3);
+}
+
+.report-button.email:hover:not(:disabled) {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(59, 130, 246, 0.4);
+}
+
+.report-button.email::before {
+  content: "📧";
+}
+
+.report-button:active:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.report-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  text-decoration: line-through;
+}
+
+/* Status Messages */
+.report-status {
+  margin-top: 16px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  border-left: 4px solid;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  animation: slideIn 0.3s ease;
+}
+
+.report-status.success {
+  background-color: #f0fdf4;
+  color: var(--success);
+  border-left-color: var(--success);
+}
+
+.report-status.success::before {
+  content: "✅";
+}
+
+.report-status.error {
+  background-color: #fee2e2;
+  color: var(--danger);
+  border-left-color: var(--danger);
+}
+
+.report-status.error::before {
+  content: "❌";
+}
+
+.report-status.loading {
+  background-color: #fef3c7;
+  color: var(--warning);
+  border-left-color: var(--warning);
+}
+
+.report-status.loading::before {
+  content: "⏳";
+  animation: spin 1s linear infinite;
+}
+
+.report-status.info {
+  background-color: #dbeafe;
+  color: var(--primary);
+  border-left-color: var(--primary);
+}
+
+.report-status.info::before {
+  content: "ℹ️";
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: white;
+  animation: spin 0.8s linear infinite;
+  margin-right: 4px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .report-buttons-container {
+    padding: 16px;
+    margin: 16px 0;
+  }
+
+  .report-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .report-button {
+    font-size: 0.85rem;
+    padding: 10px 16px;
+  }
+}
